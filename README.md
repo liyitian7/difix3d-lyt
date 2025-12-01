@@ -98,7 +98,6 @@ accelerate launch --mixed_precision=bf16 src/train_difix.py \
     --checkpointing_steps=1000 --eval_freq 1000 --viz_freq 100 \
     --lambda_lpips 1.0 --lambda_l2 1.0 --lambda_gram 1.0 --gram_loss_warmup_steps 2000 \
     --report_to "wandb" --tracker_project_name "difix" --tracker_run_name "train" --timestep 199
-```
 
 #### Multipe GPUs
 
